@@ -57,8 +57,8 @@ Data persists across restarts via a Docker volume, so stopping and restarting co
 
 The image is also published on Docker Hub — no source code required:
 ```bash
-docker pull <your-dockerhub-username>/url-shortener:latest
-docker run -p 8000:8000 --env-file .env <your-dockerhub-username>/url-shortener:latest
+docker pull nireeksha22/url-shortener:latest
+docker run -p 8000:8000 --env-file .env nireeksha22/url-shortener:latest
 ```
 *(You'll still need a PostgreSQL instance reachable via `DATABASE_URL` — either your own, or run `docker-compose up -d db` from this repo to bring one up.)*
 
