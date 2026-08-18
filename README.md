@@ -88,3 +88,11 @@ docker run -p 8000:8000 --env-file .env nireeksha22/url-shortener:latest
    ```
 
 5. Visit `http://127.0.0.1:8000/docs` to test
+
+## Running Tests
+
+Tests use pytest with an isolated SQLite database (separate from your dev/prod PostgreSQL), so they don't touch real data. Test files live under `tests/`.
+
+```bash
+docker-compose up -d
+docker-compose exec app pytest -v
